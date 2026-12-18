@@ -94,6 +94,8 @@ const cores = ['1', '2', '3', '4']
 export const ldplayerDriver: EmulatorDriver = {
   label: '雷电模拟器',
   commandField: { label: '雷电多开命令行', hint: '选择安装目录的 ldconsole.exe 或 dnconsole.exe。' },
+  // The console tools carry no product version; the player beside them does.
+  versionFile: command => join(dirname(command), 'dnplayer.exe'),
   command: ldCommand,
   discovery: {
     commands: ['ldconsole.exe', 'dnconsole.exe', 'LDPlayer9/ldconsole.exe', 'LDPlayer64/ldconsole.exe'],
