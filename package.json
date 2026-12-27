@@ -30,7 +30,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "description": "AUTO-MAS emulator-ldplayer Cordis component",
+  "description": "MASzuran emulator-ldplayer Cordis component",
   "mas": {
     "hidden": false,
     "category": "game-management",
